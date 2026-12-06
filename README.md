@@ -289,17 +289,17 @@ La ventana ofrece tres modos: **Simular inventario**, **Venta del último produc
 
 ### 2.15 Resultados obtenidos
 
-Prueba con 8 trabajadores × 300 operaciones, 12 clientes × 60 rondas y latencia de 20 µs:
+Prueba con 8 trabajadores × 300 operaciones, 12 clientes × 60 rondas y latencia de 50 µs:
 
 | Mecanismo | Stock | Último producto (vendidas / disponibles) | Contención |
 |---|---|---|---|
-| Sin sincronización | **Descuadre de 119 unidades** | **715 / 60** (sobreventa en todas las rondas) | – |
-| Mútex | Consistente | 60 / 60 | 1 141 bloqueos con espera |
-| Semáforos | Consistente | 60 / 60 | 2 048 esperas en P |
-| Monitor | Consistente | 60 / 60 | 247 esperas en condición |
-| Spinlock | Consistente | 60 / 60 | ≈ 2,4 millones de vueltas |
-| Operaciones atómicas | Consistente | 60 / 60 | 1 133 reintentos CAS |
-| Paso de mensajes | Consistente | 60 / 60 | máx. 8 mensajes en cola |
+| Sin sincronización | **Descuadre de 119 unidades** | **720 / 60** (sobreventa en todas las rondas) | – |
+| Mútex | Consistente | 60 / 60 | 953 bloqueos con espera |
+| Semáforos | Consistente | 60 / 60 | 1341 esperas en P |
+| Monitor | Consistente | 60 / 60 | 177 esperas en condición |
+| Spinlock | Consistente | 60 / 60 | ≈ 87 millones de vueltas |
+| Operaciones atómicas | Consistente | 60 / 60 | 1001 reintentos CAS |
+| Paso de mensajes | Consistente | 60 / 60 | máx. 9 mensajes en cola |
 
 *(Los valores exactos varían según el equipo y la ejecución.)*
 
@@ -352,7 +352,7 @@ Elegir el mecanismo adecuado es parte del diseño de cualquier sistema multiusua
 
 ## 4. CONCLUSIÓN
 
-El trabajo demuestra de forma experimental que **la concurrencia sin control produce resultados incorrectos**. Sin sincronización, el inventario perdió o inventó unidades y el último producto se vendió hasta 715 veces en lugar de 60. Además, el error no es determinista: cambia en cada ejecución, lo que lo hace especialmente peligroso y difícil de detectar en sistemas reales.
+El trabajo demuestra de forma experimental que **la concurrencia sin control produce resultados incorrectos**. Sin sincronización, el inventario perdió o inventó unidades y el último producto se vendió hasta 720 veces en lugar de 60. Además, el error no es determinista: cambia en cada ejecución, lo que lo hace especialmente peligroso y difícil de detectar en sistemas reales.
 
 Los seis mecanismos implementados (mútex, semáforos, monitores, spinlocks, operaciones atómicas y paso de mensajes) **eliminan por completo las inconsistencias**: el stock siempre cuadró y nunca hubo sobreventa. Sin embargo, no son equivalentes en costo ni en uso:
 

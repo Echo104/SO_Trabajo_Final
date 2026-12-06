@@ -29,11 +29,11 @@ El problema del inventario representa directamente varios de los casos planteado
 
 | Problema del curso | Cómo aparece en el inventario |
 |---|---|
-| Base de datos: actualizaciones simultáneas | Cada celda de stock es un registro que varios hilos leen y escriben a la vez |
-| Cuentas bancarias: retiros simultáneos | Vender la última unidad equivale a dos retiros sobre un saldo que solo alcanza para uno |
-| Redes: solicitudes simultáneas | En el paso de mensajes, un hilo gestor atiende las peticiones desde una cola, como un servidor |
-| Impresoras: varios usuarios | Los "muelles de carga" son un recurso limitado (3 a la vez), controlado con un semáforo contador |
-| Videojuegos / hospitales: datos compartidos | La tabla de stock es un estado compartido que se consulta en vivo mientras otros lo modifican |
+| Actualizaciones simultáneas | Cada celda de stock es un registro que varios hilos leen y escriben a la vez |
+| Retiros simultáneos | Vender la última unidad equivale a dos retiros sobre un saldo que solo alcanza para uno |
+| Solicitudes simultáneas | En el paso de mensajes, un hilo gestor atiende las peticiones desde una cola, como un servidor |
+| Varios usuarios | Los "muelles de carga" son un recurso limitado (3 a la vez), controlado con un semáforo contador |
+| Datos compartidos | La tabla de stock es un estado compartido que se consulta en vivo mientras otros lo modifican |
 
 ---
 

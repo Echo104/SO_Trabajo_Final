@@ -293,7 +293,7 @@ Prueba con 8 trabajadores × 300 operaciones, 12 clientes × 60 rondas y latenci
 
 | Mecanismo | Stock | Último producto (vendidas / disponibles) | Contención |
 |---|---|---|---|
-| Sin sincronización | **Descuadre de 119 unidades** | **720 / 60** (sobreventa en todas las rondas) | – |
+| Sin sincronización | **Descuadre de 188 unidades** | **720 / 60** (sobreventa en todas las rondas) | – |
 | Mútex | Consistente | 60 / 60 | 953 bloqueos con espera |
 | Semáforos | Consistente | 60 / 60 | 1341 esperas en P |
 | Monitor | Consistente | 60 / 60 | 177 esperas en condición |

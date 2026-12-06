@@ -1,0 +1,3 @@
+D:\Apps\Qt\Tools\CMake_64\bin\cmake.exe -E rm -f CMakeFiles\InventarioAlmacen.dir/objects.a
+D:\Apps\Qt\Tools\mingw1310_64\bin\ar.exe qc CMakeFiles\InventarioAlmacen.dir/objects.a @CMakeFiles\InventarioAlmacen.dir\objects1.rsp
+D:\Apps\Qt\Tools\mingw1310_64\bin\g++.exe -g -mwindows -Wl,--whole-archive CMakeFiles\InventarioAlmacen.dir/objects.a -Wl,--no-whole-archive -o InventarioAlmacen.exe -Wl,--out-implib,libInventarioAlmacen.dll.a -Wl,--major-image-version,0,--minor-image-version,0 @CMakeFiles\InventarioAlmacen.dir\linkLibs.rsp

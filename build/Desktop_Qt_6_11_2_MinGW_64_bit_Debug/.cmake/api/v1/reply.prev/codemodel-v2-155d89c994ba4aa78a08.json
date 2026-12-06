@@ -1,0 +1,79 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-Debug-43d6d4512d56944cfd79.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.16"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2
+					]
+				}
+			],
+			"name" : "Debug",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "InventarioAlmacen",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "InventarioAlmacen::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-InventarioAlmacen-Debug-c7ab84a090110d748713.json",
+					"name" : "InventarioAlmacen",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "InventarioAlmacen_autogen::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-InventarioAlmacen_autogen-Debug-f170664b66931dc39344.json",
+					"name" : "InventarioAlmacen_autogen",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "InventarioAlmacen_autogen_timestamp_deps::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-InventarioAlmacen_autogen_timestamp_deps-Debug-8935b1c0f1b8d9096fc9.json",
+					"name" : "InventarioAlmacen_autogen_timestamp_deps",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "C:/Users/Windows/Documents/InventarioAlmacen/build/Desktop_Qt_6_11_2_MinGW_64_bit_Debug",
+		"source" : "C:/Users/Windows/Documents/InventarioAlmacen"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 7
+	}
+}
